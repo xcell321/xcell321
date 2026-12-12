@@ -1,5 +1,7 @@
 <h2 align="center">Edsiel Ursal</h2>
 
+![Edsiel's banner](./assets/programming-banner.png)
+
 ---
 
 ![Edsiel's Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=xcell321&locale=en&hide_title=true&layout=compact&card_width=350&langs_count=8&order=2&bg_color=15131C&text_color=C1B1FF&border_color=322D5B&hide_border=true&border_radius=16)
