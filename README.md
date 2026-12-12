@@ -6,20 +6,6 @@ I build real things and ship them. I orchestrate AI agents, verify the results, 
 
 ---
 
-## 🚀 What I'm building
-
-| Project | What it is |
-|---|---|
-| 📱 **Schedule Alarm** | Upload a school schedule, alarms set themselves before class |
-| 🛠️ **reviewer-harness** | Anti-breakage rules, skills & prompts synced to 8 AI runtimes |
-| 🥫 **Community Pantry** | Donate food, delivery boys bring it to the homeless — live in Bogo City |
-| 🤖 **DevPilot AI** | Local-first developer workspace |
-| 🛡️ **BizSentry AI** | AI-assisted incident investigation for small businesses |
-| 🔧 **FixLink** | "Grab for repair techs" — TESDA-verified technicians in Cebu |
-| 🧾 **DebtList** | Offline-first digital utang ledger for sari-sari stores |
-
----
-
 ## 🧰 Tech I use
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
