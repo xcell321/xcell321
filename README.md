@@ -1,6 +1,6 @@
 <h2 align="center">Edsiel Ursal</h2>
 
-![Edsiel's banner](./assets/programming-banner.png)
+<img src="./assets/programming-banner.png" width="100%" alt="Edsiel's banner">
 
 ---
 
@@ -8,7 +8,5 @@
 ![Edsiel's Github Streak](https://github-readme-streak-stats.herokuapp.com/?user=xcell321&theme=material-palenight&currStreakNum=ffffff&background=15131C&border=40317A&currStreakLabel=C1B1FF&fire=FF6B00&ring=C693EA&dates=C1B1FF&sideNums=ffffff&sideLabels=C1B1FF&stroke=322D5B&hide_border=true&border_radius=16)
 
 ![Edsiel's Github Stats](https://github-readme-stats.vercel.app/api?username=xcell321&show_icons=true&theme=material-palenight&rank_icon=github&hide=stars,contribs&hide_border=true&include_all_commits=true&hide_title=true&border_radius=16&card_width=495&bg_color=15131C&text_color=C1B1FF&title_color=C1B1FF&icon_color=C693EA&border_color=322D5B)
-
-![Edsiel's Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=xcell321&theme=material-palenight&bg_color=15131C&text_color=ffffff&area=true&order=5&hide_title=true&hide_border=true&radius=16)
 
 ---
